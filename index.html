@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Happy Birthday Kannaya</title>
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Comic Sans MS', cursive;
+  overflow: hidden;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  width: 80%;
+  max-width: 400px;
+  animation: pop 1s ease;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+h1 {
+  color: #ff4d6d;
+  animation: glow 2s infinite alternate;
+}
+
+p {
+  font-size: 18px;
+  color: #444;
+}
+
+@keyframes pop {
+  from { transform: scale(0); }
+  to { transform: scale(1); }
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 5px pink; }
+  to { text-shadow: 0 0 20px red; }
+}
+
+.heart {
+  position: absolute;
+  color: red;
+  font-size: 20px;
+  animation: float 5s linear infinite;
+}
+
+@keyframes float {
+  from { bottom: -10%; opacity: 1; }
+  to { bottom: 110%; opacity: 0; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <h1>🎂 Happy 20th Birthday Kannaya 💖</h1>
+
+  <!-- ✍️ YOU WILL TYPE YOUR MESSAGE HERE -->
+  <p>
+  HAPPIEST BORN DAY💝 to the man who holds my heart and my future💌. May this year bring you all the joy and success you deserve😘.
+    Nannalu idhi manam kalisinaka ni 1st birthday i feel like i am celebrating my own born baby's birthday 🥹 
+    1st day ninu kalisinappudu yedho theliayini connection nanna ✨ tharvatha antha fast fast ga ayipoinati anipisthundhey. Nv na number adagadam nen ivadam hours hours calls matladukovadam idharaki okatey sari bond match abadam okariki okaru care thesukovadam antha gurthu thechukuntuney chala bagundhi💖
+    Idharilo evarikaina bad mood or day bad ga jeragadam kani mana intlo valaki mana gurinchi thelvadam jeriginapoudu okari okaru supportive unam chudu beautiful asalu💯
+    Kani nak appud appudu anipisthadhi nanna nik intlo m ana ayithey nitho lekunda nik msg chryakunda ontariga odhilesthuna🥺 ntha try chesina cheyaleka pothuna nanna kani mana pelli ayinaka ninu odhili yekadiki velanu bangaru and nv kida nanu odhilu yekadiki velodhu🫂
+    Manam itlaney okariki okaru thoduga untu okariki okaru gaadamayina premani chupinchukuntu chalaaa happy ga undali🥰
+    ONCE AGAIN HAPPY BIRTHDAY KANNAYA 😘😘
+    LOVE YOU SOOO MUCH BUJJI❤️‍🔥
+  </p>
+
+  <p>Forever yours 💫</p>
+</div>
+
+<script>
+for (let i = 0; i < 30; i++) {
+  let heart = document.createElement("div");
+  heart.className = "heart";
+  heart.innerHTML = "❤️";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.animationDuration = (Math.random() * 3 + 3) + "s";
+  document.body.appendChild(heart);
+}
+</script>
+
+</body>
+</html>
